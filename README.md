@@ -22,11 +22,11 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
+- [feat(nvim): navigate between Neovim and Rex splits with smart-splits](https://github.com/EloToJaa/dotfiles/pull/886) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [feat(luciole): set themed folder icons for user dirs and code](https://github.com/EloToJaa/dotfiles/pull/885) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [refactor(workmux): use rex backend and disable tmux](https://github.com/EloToJaa/dotfiles/pull/884) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(karakeep): move off port 3003 used by immich machine learning](https://github.com/EloToJaa/dotfiles/pull/883) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(clan): back up worker and let the deploy user list borgbackup archives](https://github.com/EloToJaa/dotfiles/pull/879) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [refactor(ai): source agent skills from flake inputs](https://github.com/EloToJaa/dotfiles/pull/878) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(desktop): add luciole file manager](https://github.com/EloToJaa/dotfiles/pull/876) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
