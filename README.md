@@ -22,11 +22,11 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
+- [fix(paperless): reject duplicate documents on consumption](https://github.com/EloToJaa/dotfiles/pull/898) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [feat(tmux): restore tmux and switch workmux back from rex](https://github.com/EloToJaa/dotfiles/pull/897) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(ci): drop the nix-update patch that no longer applies](https://github.com/EloToJaa/dotfiles/pull/891) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(worker): cap build memory to prevent OOM lockups](https://github.com/EloToJaa/dotfiles/pull/890) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [feat(nvim): navigate between Neovim and Rex splits with smart-splits](https://github.com/EloToJaa/dotfiles/pull/886) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(luciole): set themed folder icons for user dirs and code](https://github.com/EloToJaa/dotfiles/pull/885) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [refactor(workmux): use rex backend and disable tmux](https://github.com/EloToJaa/dotfiles/pull/884) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
