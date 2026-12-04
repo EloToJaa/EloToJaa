@@ -22,11 +22,11 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
+- [feat(ssh): add post-quantum user ssh keys and github keys via clan vars](https://github.com/EloToJaa/dotfiles/pull/923) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(ci): run auto-merge on pull_request instead of pull_request_target](https://github.com/EloToJaa/dotfiles/pull/921) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(paperless): reject duplicate documents on consumption](https://github.com/EloToJaa/dotfiles/pull/898) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [feat(tmux): restore tmux and switch workmux back from rex](https://github.com/EloToJaa/dotfiles/pull/897) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(ci): drop the nix-update patch that no longer applies](https://github.com/EloToJaa/dotfiles/pull/891) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [fix(worker): cap build memory to prevent OOM lockups](https://github.com/EloToJaa/dotfiles/pull/890) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
