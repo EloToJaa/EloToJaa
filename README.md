@@ -6,8 +6,8 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 👷 Check out what I'm currently working on
 
-- [EloToJaa/leetcode](https://github.com/EloToJaa/leetcode) - My solutions to leetcode problems
 - [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles) - My dotfiles
+- [EloToJaa/leetcode](https://github.com/EloToJaa/leetcode) - My solutions to leetcode problems
 - [EloToJaa/noctalia-monitors](https://github.com/EloToJaa/noctalia-monitors) - Noctalia plugin to manage monitors (position, resolution, refresh rate, scale) on Umbriel
 - [EloToJaa/neetcode-submissions](https://github.com/EloToJaa/neetcode-submissions) - My NeetCode.io problem submissions
 - [EloToJaa/Algorithms](https://github.com/EloToJaa/Algorithms) - A library of all the algorithms I wrote in C&#43;&#43;
@@ -22,11 +22,11 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
+- [fix(rex): load neorex actions from the store and use neorex in Rex panes](https://github.com/EloToJaa/dotfiles/pull/941) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(flaresolverr): go back to the podman container](https://github.com/EloToJaa/dotfiles/pull/931) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [feat(rex): add leaf to the Rex command palette](https://github.com/EloToJaa/dotfiles/pull/927) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [feat(machines): add vm machine and libvirt vm on desktop](https://github.com/EloToJaa/dotfiles/pull/926) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(flake): drop stale nixbot treefmt-nix follows override](https://github.com/EloToJaa/dotfiles/pull/925) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(nvim): replace smart-splits rex backend with neorex](https://github.com/EloToJaa/dotfiles/pull/924) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
