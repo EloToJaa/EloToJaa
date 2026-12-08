@@ -22,11 +22,11 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
+- [feat(ai): make crash threads fix the crash in a dotfiles worktree](https://github.com/EloToJaa/dotfiles/pull/945) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [fix(audio): disable pipewire x11 bell module](https://github.com/EloToJaa/dotfiles/pull/944) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [chore(rex): pin rex-rune to release tags and update it with nixbot](https://github.com/EloToJaa/dotfiles/pull/943) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [fix(nvim): remove bufferline plugin module](https://github.com/EloToJaa/dotfiles/pull/942) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(rex): load neorex actions from the store and use neorex in Rex panes](https://github.com/EloToJaa/dotfiles/pull/941) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [fix(flaresolverr): go back to the podman container](https://github.com/EloToJaa/dotfiles/pull/931) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(rex): add leaf to the Rex command palette](https://github.com/EloToJaa/dotfiles/pull/927) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(machines): add vm machine and libvirt vm on desktop](https://github.com/EloToJaa/dotfiles/pull/926) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [fix(flake): drop stale nixbot treefmt-nix follows override](https://github.com/EloToJaa/dotfiles/pull/925) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
