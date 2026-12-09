@@ -22,11 +22,11 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
+- [chore(homelab): remove forward auth from qbittorrent, prowlarr and bazarr](https://github.com/EloToJaa/dotfiles/pull/947) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [fix(rex): use neorex nvim cwd for lazygit pane directory](https://github.com/EloToJaa/dotfiles/pull/946) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [feat(ai): make crash threads fix the crash in a dotfiles worktree](https://github.com/EloToJaa/dotfiles/pull/945) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(audio): disable pipewire x11 bell module](https://github.com/EloToJaa/dotfiles/pull/944) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [chore(rex): pin rex-rune to release tags and update it with nixbot](https://github.com/EloToJaa/dotfiles/pull/943) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [fix(nvim): remove bufferline plugin module](https://github.com/EloToJaa/dotfiles/pull/942) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [fix(rex): load neorex actions from the store and use neorex in Rex panes](https://github.com/EloToJaa/dotfiles/pull/941) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
