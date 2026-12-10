@@ -22,11 +22,11 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
+- [fix(umbriel): correct workspace keybind switch arguments](https://github.com/EloToJaa/dotfiles/pull/953) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [chore(homelab): remove forward auth from qbittorrent, prowlarr and bazarr](https://github.com/EloToJaa/dotfiles/pull/947) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(rex): use neorex nvim cwd for lazygit pane directory](https://github.com/EloToJaa/dotfiles/pull/946) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [feat(ai): make crash threads fix the crash in a dotfiles worktree](https://github.com/EloToJaa/dotfiles/pull/945) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(audio): disable pipewire x11 bell module](https://github.com/EloToJaa/dotfiles/pull/944) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [chore(rex): pin rex-rune to release tags and update it with nixbot](https://github.com/EloToJaa/dotfiles/pull/943) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
