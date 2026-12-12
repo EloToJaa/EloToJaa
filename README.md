@@ -22,11 +22,11 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
+- [fix(fileflows): use built-in liveness endpoint for gatus](https://github.com/EloToJaa/dotfiles/pull/979) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [fix(rex): set Rex Rune font size to 9pt and Catppuccin Mocha theme](https://github.com/EloToJaa/dotfiles/pull/978) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [fix(homelab): resolve Podman DNS collision with Blocky and Gatus startup race](https://github.com/EloToJaa/dotfiles/pull/973) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [feat(fileflows): add FileFlows homelab module and enable on server](https://github.com/EloToJaa/dotfiles/pull/972) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [feat(jellyfin): configure rffmpeg offloading to worker with local fallback](https://github.com/EloToJaa/dotfiles/pull/971) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(antigravity): allowlist configured MCP servers](https://github.com/EloToJaa/dotfiles/pull/970) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(ai): migrate commented-out codex settings](https://github.com/EloToJaa/dotfiles/pull/969) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(ai): route codex through the hub](https://github.com/EloToJaa/dotfiles/pull/968) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
