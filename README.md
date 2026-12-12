@@ -22,19 +22,19 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
-- [feat(ai): migrate grok and cursor modules to grok-build](https://github.com/EloToJaa/dotfiles/pull/959) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(ai): add antigravity module and switch default provider](https://github.com/EloToJaa/dotfiles/pull/958) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [fix(umbriel): correct workspace keybind switch arguments](https://github.com/EloToJaa/dotfiles/pull/953) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [chore(homelab): remove forward auth from qbittorrent, prowlarr and bazarr](https://github.com/EloToJaa/dotfiles/pull/947) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [fix(rex): use neorex nvim cwd for lazygit pane directory](https://github.com/EloToJaa/dotfiles/pull/946) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [feat(fileflows): add FileFlows homelab module and enable on server](https://github.com/EloToJaa/dotfiles/pull/972) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [feat(jellyfin): configure rffmpeg offloading to worker with local fallback](https://github.com/EloToJaa/dotfiles/pull/971) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [feat(antigravity): allowlist configured MCP servers](https://github.com/EloToJaa/dotfiles/pull/970) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [feat(ai): migrate commented-out codex settings](https://github.com/EloToJaa/dotfiles/pull/969) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [feat(ai): route codex through the hub](https://github.com/EloToJaa/dotfiles/pull/968) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
+- [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) - 
 - [ShareX/ShareX-Rust](https://github.com/ShareX/ShareX-Rust) - ShareX Rust Port WIP
 - [AshleyYakeley/NixVirt](https://github.com/AshleyYakeley/NixVirt) - LibVirt domain management for Nix
 - [DeepanshuMishraa/leaf](https://github.com/DeepanshuMishraa/leaf) - Read PDFs, markdown files and web articles in the terminal.
 - [Muddyblack/nixdatifier](https://github.com/Muddyblack/nixdatifier) - My take on bringing NixOS generation tracking into the  Desktop.  Inspired by apdatifier
-- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
 
 #### 📰 Recent Blog Posts
 
