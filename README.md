@@ -6,8 +6,8 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 👷 Check out what I'm currently working on
 
-- [EloToJaa/leetcode](https://github.com/EloToJaa/leetcode) - My solutions to leetcode problems
 - [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles) - My dotfiles
+- [EloToJaa/leetcode](https://github.com/EloToJaa/leetcode) - My solutions to leetcode problems
 - [EloToJaa/noctalia-monitors](https://github.com/EloToJaa/noctalia-monitors) - Noctalia plugin to manage monitors (position, resolution, refresh rate, scale) on Umbriel
 - [EloToJaa/neetcode-submissions](https://github.com/EloToJaa/neetcode-submissions) - My NeetCode.io problem submissions
 - [EloToJaa/Algorithms](https://github.com/EloToJaa/Algorithms) - A library of all the algorithms I wrote in C&#43;&#43;
@@ -22,19 +22,19 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
+- [fix(jellyfin): ensure /var/lib/nfs/etab exists before nfs-mountd starts](https://github.com/EloToJaa/dotfiles/pull/983) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [fix(antigravity): add acp proxy to auto-approve configured mcp servers](https://github.com/EloToJaa/dotfiles/pull/982) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(fileflows): use built-in liveness endpoint for gatus](https://github.com/EloToJaa/dotfiles/pull/979) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(rex): set Rex Rune font size to 9pt and Catppuccin Mocha theme](https://github.com/EloToJaa/dotfiles/pull/978) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(homelab): resolve Podman DNS collision with Blocky and Gatus startup race](https://github.com/EloToJaa/dotfiles/pull/973) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(fileflows): add FileFlows homelab module and enable on server](https://github.com/EloToJaa/dotfiles/pull/972) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(jellyfin): configure rffmpeg offloading to worker with local fallback](https://github.com/EloToJaa/dotfiles/pull/971) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
+- [joshuaboniface/rffmpeg](https://github.com/joshuaboniface/rffmpeg) - rffmpeg: remote SSH FFmpeg wrapper tool
 - [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) - 
 - [ShareX/ShareX-Rust](https://github.com/ShareX/ShareX-Rust) - ShareX Rust Port WIP
 - [AshleyYakeley/NixVirt](https://github.com/AshleyYakeley/NixVirt) - LibVirt domain management for Nix
 - [DeepanshuMishraa/leaf](https://github.com/DeepanshuMishraa/leaf) - Read PDFs, markdown files and web articles in the terminal.
-- [Muddyblack/nixdatifier](https://github.com/Muddyblack/nixdatifier) - My take on bringing NixOS generation tracking into the  Desktop.  Inspired by apdatifier
 
 #### 📰 Recent Blog Posts
 
