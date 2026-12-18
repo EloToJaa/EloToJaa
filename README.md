@@ -32,7 +32,7 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 - [joshuaboniface/rffmpeg](https://github.com/joshuaboniface/rffmpeg) - rffmpeg: remote SSH FFmpeg wrapper tool
 - [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) - Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility
-- [ShareX/ShareX-Rust](https://github.com/ShareX/ShareX-Rust) - ShareX Rust Port WIP
+- [ShareX/ShareX-Canary](https://github.com/ShareX/ShareX-Canary) - ShareX Canary — experimental Rust port trying ShareX/nsh (Native Shell)
 - [AshleyYakeley/NixVirt](https://github.com/AshleyYakeley/NixVirt) - LibVirt domain management for Nix
 - [DeepanshuMishraa/leaf](https://github.com/DeepanshuMishraa/leaf) - Read PDFs, markdown files and web articles in the terminal.
 
