@@ -22,11 +22,11 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
+- [fix(lazygit): remove obsolete git.log.order default setting](https://github.com/EloToJaa/dotfiles/pull/1030) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [feat(rex): configure sesh and workmux for rex backend](https://github.com/EloToJaa/dotfiles/pull/1009) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [chore(tmux): disable tmux by default](https://github.com/EloToJaa/dotfiles/pull/1008) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [refactor(nixos): remove srvos and inline useful defaults](https://github.com/EloToJaa/dotfiles/pull/1003) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [feat(desktop): replace kitty with kitty.kitten](https://github.com/EloToJaa/dotfiles/pull/1002) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [chore(base): remove htop from systemPackages](https://github.com/EloToJaa/dotfiles/pull/1001) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
