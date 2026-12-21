@@ -22,11 +22,11 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
+- [fix(jellyfin-desktop): temporarily pin to unstable](https://github.com/EloToJaa/dotfiles/pull/1044) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [fix(umbriel): avoid reload warnings from packaged config on upgrades](https://github.com/EloToJaa/dotfiles/pull/1043) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [feat(harmonia): give worker binary cache highest priority](https://github.com/EloToJaa/dotfiles/pull/1042) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(lazygit): remove obsolete git.log.order default setting](https://github.com/EloToJaa/dotfiles/pull/1030) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [feat(rex): configure sesh and workmux for rex backend](https://github.com/EloToJaa/dotfiles/pull/1009) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [chore(tmux): disable tmux by default](https://github.com/EloToJaa/dotfiles/pull/1008) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [refactor(nixos): remove srvos and inline useful defaults](https://github.com/EloToJaa/dotfiles/pull/1003) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
