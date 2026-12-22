@@ -22,11 +22,11 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
+- [chore(vm): switch from user session to system libvirt](https://github.com/EloToJaa/dotfiles/pull/1047) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [chore(desktop): disable rustdesk](https://github.com/EloToJaa/dotfiles/pull/1046) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [chore(server): disable rustdesk module](https://github.com/EloToJaa/dotfiles/pull/1045) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(jellyfin-desktop): temporarily pin to unstable](https://github.com/EloToJaa/dotfiles/pull/1044) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(umbriel): avoid reload warnings from packaged config on upgrades](https://github.com/EloToJaa/dotfiles/pull/1043) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(harmonia): give worker binary cache highest priority](https://github.com/EloToJaa/dotfiles/pull/1042) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [fix(lazygit): remove obsolete git.log.order default setting](https://github.com/EloToJaa/dotfiles/pull/1030) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(rex): configure sesh and workmux for rex backend](https://github.com/EloToJaa/dotfiles/pull/1009) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
