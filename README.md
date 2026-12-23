@@ -22,11 +22,11 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
+- [chore(overlays): remove obsolete workaround overrides](https://github.com/EloToJaa/dotfiles/pull/1058) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [chore(vm): switch from user session to system libvirt](https://github.com/EloToJaa/dotfiles/pull/1047) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [chore(desktop): disable rustdesk](https://github.com/EloToJaa/dotfiles/pull/1046) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [chore(server): disable rustdesk module](https://github.com/EloToJaa/dotfiles/pull/1045) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(jellyfin-desktop): temporarily pin to unstable](https://github.com/EloToJaa/dotfiles/pull/1044) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [fix(umbriel): avoid reload warnings from packaged config on upgrades](https://github.com/EloToJaa/dotfiles/pull/1043) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
