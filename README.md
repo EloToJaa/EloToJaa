@@ -22,11 +22,11 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
+- [feat(desktop): add isolated virtual-desktop MCP server alongside live Umbriel session](https://github.com/EloToJaa/dotfiles/pull/1078) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [feat(desktop): enable computer-use-linux MCP server on desktop](https://github.com/EloToJaa/dotfiles/pull/1077) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [feat(ardia): mirror Zen browser settings and shortcuts](https://github.com/EloToJaa/dotfiles/pull/1076) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [fix(umbriel): stop bare Mod key from opening app launcher](https://github.com/EloToJaa/dotfiles/pull/1075) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [feat(desktop): add Ardia browser](https://github.com/EloToJaa/dotfiles/pull/1074) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [chore(overlays): remove obsolete workaround overrides](https://github.com/EloToJaa/dotfiles/pull/1058) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [chore(vm): switch from user session to system libvirt](https://github.com/EloToJaa/dotfiles/pull/1047) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [chore(desktop): disable rustdesk](https://github.com/EloToJaa/dotfiles/pull/1046) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [chore(server): disable rustdesk module](https://github.com/EloToJaa/dotfiles/pull/1045) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
