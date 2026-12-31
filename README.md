@@ -22,11 +22,11 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
-- [feat(ardia): bind sidebar toggle to ctrl&#43;b and add site dark mode shortcut](https://github.com/EloToJaa/dotfiles/pull/1087) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(syncthing): sync Ardia data across machines and Android with Syncthing](https://github.com/EloToJaa/dotfiles/pull/1086) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(ardia): remove top toolbar and move URL and extensions to sidebar](https://github.com/EloToJaa/dotfiles/pull/1085) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(homelab): add native Excaliself service at excali.server.elotoja.com](https://github.com/EloToJaa/dotfiles/pull/1084) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [fix(umbriel): make Mod&#43;b launch the Ardia browser instead of its CLI](https://github.com/EloToJaa/dotfiles/pull/1083) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [fix(prometheus): stop RemoteWriteSamplesRejected failing rule evaluation](https://github.com/EloToJaa/dotfiles/pull/1099) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [chore(flake): update all flake inputs](https://github.com/EloToJaa/dotfiles/pull/1098) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [fix(nginx): stop duplicate otel module load breaking startup on 26.11](https://github.com/EloToJaa/dotfiles/pull/1097) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [feat(proj): update to NixOS 26.11](https://github.com/EloToJaa/dotfiles/pull/1096) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [feat(thinker): enable AI virtual desktop and computer-use alongside Umbriel](https://github.com/EloToJaa/dotfiles/pull/1095) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
