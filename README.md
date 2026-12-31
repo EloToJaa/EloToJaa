@@ -22,11 +22,11 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
-- [fix(prometheus): stop RemoteWriteSamplesRejected failing rule evaluation](https://github.com/EloToJaa/dotfiles/pull/1099) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [chore(flake): update all flake inputs](https://github.com/EloToJaa/dotfiles/pull/1098) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [fix(nginx): stop duplicate otel module load breaking startup on 26.11](https://github.com/EloToJaa/dotfiles/pull/1097) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(proj): update to NixOS 26.11](https://github.com/EloToJaa/dotfiles/pull/1096) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(thinker): enable AI virtual desktop and computer-use alongside Umbriel](https://github.com/EloToJaa/dotfiles/pull/1095) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [fix(network): resolve networkd, NetworkManager, and wlan0 sysctl warnings on servers](https://github.com/EloToJaa/dotfiles/pull/1109) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [fix(home-assistant): add cast, zha, and ibeacon to extraComponents](https://github.com/EloToJaa/dotfiles/pull/1108) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [fix(wireguard): order netns services after namespace and tunnel startup](https://github.com/EloToJaa/dotfiles/pull/1107) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [fix(bazarr): configure allowed_hosts and trusted_proxy](https://github.com/EloToJaa/dotfiles/pull/1106) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [fix(gatus): order gatus.service after nginx.service for OIDC discovery](https://github.com/EloToJaa/dotfiles/pull/1105) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
