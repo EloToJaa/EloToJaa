@@ -22,19 +22,19 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
-- [feat(ardia): match Zen sidebar behavior and make Ardia default browser](https://github.com/EloToJaa/dotfiles/pull/1082) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [fix(nfs): prevent unreachable NFS shares from wedging servers](https://github.com/EloToJaa/dotfiles/pull/1081) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(desktop): add isolated virtual-desktop MCP server alongside live Umbriel session](https://github.com/EloToJaa/dotfiles/pull/1078) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(desktop): enable computer-use-linux MCP server on desktop](https://github.com/EloToJaa/dotfiles/pull/1077) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(ardia): mirror Zen browser settings and shortcuts](https://github.com/EloToJaa/dotfiles/pull/1076) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [feat(ardia): bind sidebar toggle to ctrl&#43;b and add site dark mode shortcut](https://github.com/EloToJaa/dotfiles/pull/1087) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [feat(syncthing): sync Ardia data across machines and Android with Syncthing](https://github.com/EloToJaa/dotfiles/pull/1086) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [feat(ardia): remove top toolbar and move URL and extensions to sidebar](https://github.com/EloToJaa/dotfiles/pull/1085) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [feat(homelab): add native Excaliself service at excali.server.elotoja.com](https://github.com/EloToJaa/dotfiles/pull/1084) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [fix(umbriel): make Mod&#43;b launch the Ardia browser instead of its CLI](https://github.com/EloToJaa/dotfiles/pull/1083) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
+- [maciekzygmunt/excaliself](https://github.com/maciekzygmunt/excaliself) - Your team&#39;s whiteboard, on your server. Self-hosted Excalidraw with accounts, folders, and search.
 - [joshuaboniface/rffmpeg](https://github.com/joshuaboniface/rffmpeg) - rffmpeg: remote SSH FFmpeg wrapper tool
 - [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) - Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility
 - [ShareX/ShareX-Canary](https://github.com/ShareX/ShareX-Canary) - ShareX Canary — experimental Rust port trying ShareX/nsh (Native Shell)
 - [AshleyYakeley/NixVirt](https://github.com/AshleyYakeley/NixVirt) - LibVirt domain management for Nix
-- [DeepanshuMishraa/leaf](https://github.com/DeepanshuMishraa/leaf) - Read PDFs, markdown files and web articles in the terminal.
 
 #### 📰 Recent Blog Posts
 
