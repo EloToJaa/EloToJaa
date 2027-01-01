@@ -22,19 +22,19 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
+- [fix(worker): prevent Nixbot build timeouts under heavy rebuilds](https://github.com/EloToJaa/dotfiles/pull/1114) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [feat(worker): enable postgres module on PostgreSQL 18 and drop PG 17 pin](https://github.com/EloToJaa/dotfiles/pull/1112) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [fix(worker): pin PostgreSQL 17 to restore Nixbot build history](https://github.com/EloToJaa/dotfiles/pull/1111) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [feat(homelab): replace FlareSolverr with Trawl OCI container on server](https://github.com/EloToJaa/dotfiles/pull/1110) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(network): resolve networkd, NetworkManager, and wlan0 sysctl warnings on servers](https://github.com/EloToJaa/dotfiles/pull/1109) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [fix(home-assistant): add cast, zha, and ibeacon to extraComponents](https://github.com/EloToJaa/dotfiles/pull/1108) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [fix(wireguard): order netns services after namespace and tunnel startup](https://github.com/EloToJaa/dotfiles/pull/1107) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [fix(bazarr): configure allowed_hosts and trusted_proxy](https://github.com/EloToJaa/dotfiles/pull/1106) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [fix(gatus): order gatus.service after nginx.service for OIDC discovery](https://github.com/EloToJaa/dotfiles/pull/1105) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
+- [germondai/trawl](https://github.com/germondai/trawl) - Web scraping engine with apps for macOS, Windows, Linux and Android. CLI, TypeScript SDK, Docker, MCP and a FlareSolverr-compatible API.
 - [maciekzygmunt/excaliself](https://github.com/maciekzygmunt/excaliself) - Your team&#39;s whiteboard, on your server. Self-hosted Excalidraw with accounts, folders, and search.
 - [joshuaboniface/rffmpeg](https://github.com/joshuaboniface/rffmpeg) - rffmpeg: remote SSH FFmpeg wrapper tool
 - [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) - Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility
 - [ShareX/ShareX-Canary](https://github.com/ShareX/ShareX-Canary) - ShareX Canary — experimental Rust port trying ShareX/nsh (Native Shell)
-- [AshleyYakeley/NixVirt](https://github.com/AshleyYakeley/NixVirt) - LibVirt domain management for Nix
 
 #### 📰 Recent Blog Posts
 
