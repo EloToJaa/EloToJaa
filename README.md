@@ -22,11 +22,11 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
+- [fix(gatus): disambiguate multi-host endpoints so Gatus stops crash-looping](https://github.com/EloToJaa/dotfiles/pull/1118) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [fix(trawl): disable WireGuard on server so Cloudflare doesn&#39;t block scrapes](https://github.com/EloToJaa/dotfiles/pull/1117) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(worker): prevent Nixbot build timeouts under heavy rebuilds](https://github.com/EloToJaa/dotfiles/pull/1114) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [feat(worker): enable postgres module on PostgreSQL 18 and drop PG 17 pin](https://github.com/EloToJaa/dotfiles/pull/1112) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(worker): pin PostgreSQL 17 to restore Nixbot build history](https://github.com/EloToJaa/dotfiles/pull/1111) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(homelab): replace FlareSolverr with Trawl OCI container on server](https://github.com/EloToJaa/dotfiles/pull/1110) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [fix(network): resolve networkd, NetworkManager, and wlan0 sysctl warnings on servers](https://github.com/EloToJaa/dotfiles/pull/1109) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
