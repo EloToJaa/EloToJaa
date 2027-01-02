@@ -22,11 +22,11 @@ I'm Łukasz. I'm a software engineer. I like to explore different technologies a
 
 #### 🔨 My recent Pull Requests
 
+- [feat(gaming): add ViceLauncher package and desktop module](https://github.com/EloToJaa/dotfiles/pull/1125) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [feat(desktop): replace rqbit with qBittorrent desktop client](https://github.com/EloToJaa/dotfiles/pull/1124) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
+- [feat(desktop): stack Umbriel workspace 8, add gaming module with PengVIn, and split desktop config.nix](https://github.com/EloToJaa/dotfiles/pull/1123) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(gatus): disambiguate multi-host endpoints so Gatus stops crash-looping](https://github.com/EloToJaa/dotfiles/pull/1118) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 - [fix(trawl): disable WireGuard on server so Cloudflare doesn&#39;t block scrapes](https://github.com/EloToJaa/dotfiles/pull/1117) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [fix(worker): prevent Nixbot build timeouts under heavy rebuilds](https://github.com/EloToJaa/dotfiles/pull/1114) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [feat(worker): enable postgres module on PostgreSQL 18 and drop PG 17 pin](https://github.com/EloToJaa/dotfiles/pull/1112) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
-- [fix(worker): pin PostgreSQL 17 to restore Nixbot build history](https://github.com/EloToJaa/dotfiles/pull/1111) on [EloToJaa/dotfiles](https://github.com/EloToJaa/dotfiles)
 
 #### ⭐ Recent Stars
 
